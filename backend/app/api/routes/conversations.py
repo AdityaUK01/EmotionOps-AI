@@ -11,6 +11,7 @@ from app.models.user import User
 from app.schemas.conversation import ConversationCreate, ConversationOut
 from app.schemas.message import MessageCreate, MessageOut
 from app.services.emotion_classifier import classify_emotion
+from app.services.s3_ingest import upload_raw_emotion_event
 
 router = APIRouter(prefix="/api/conversations", tags=["conversations"])
 
@@ -67,6 +68,27 @@ def send_message(
     db.add(event)
     db.commit()
     db.refresh(message)
+    db.refresh(event)
+
+    upload_raw_emotion_event(
+        event_id=event.id,
+        payload={
+            "event_id": event.id,
+            "message_id": message.id,
+            "conversation_id": convo.id,
+            "user_id": current_user.id,
+            "sender": message.sender,
+            "content": message.content,
+            "emotion": event.emotion,
+            "secondary_emotion": event.secondary_emotion,
+            "sentiment": event.sentiment,
+            "intensity": event.intensity,
+            "confidence": event.confidence,
+            "model_version": event.model_version,
+            "created_at": message.created_at,
+        },
+    )
+
     return message
 
 

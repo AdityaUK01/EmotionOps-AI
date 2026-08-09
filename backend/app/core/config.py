@@ -10,5 +10,8 @@ class Settings(BaseSettings):
     ALGORITHM: str = "HS256"
     ENV: str = "development"
 
+    AWS_S3_BUCKET: str = ""
+    AWS_REGION: str = "ap-south-1"
+
 
 settings = Settings()
