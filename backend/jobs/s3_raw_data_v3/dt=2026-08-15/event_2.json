@@ -1,1 +1,0 @@
-{"event_id": 2, "message_id": 2, "conversation_id": 2, "user_id": 2, "sender": "user", "content": "I just got promoted, this is amazing!", "emotion": "surprise", "secondary_emotion": "happy", "sentiment": "positive", "intensity": 0.8215, "confidence": 0.8215, "model_version": "emotion-distilroberta-v1", "created_at": "2026-08-15 11:07:59"}

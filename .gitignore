@@ -11,3 +11,7 @@ backend/jobs/s3_raw_data/
 backend/jobs/s3_raw_data_v2/
 backend/warehouse/output/
 *.parquet
+backend/dbt/emotionops_dbt/target/
+backend/dbt/emotionops_dbt/logs/
+backend/dbt/emotionops_dbt/dbt_packages/
+backend/jobs/s3_raw_data*/
