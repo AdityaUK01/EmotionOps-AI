@@ -1,0 +1,1 @@
+{"event_id": 3, "message_id": 3, "conversation_id": 2, "user_id": 2, "sender": "user", "content": "This bug has been driving me crazy for hours, so frustrating", "emotion": "sad", "secondary_emotion": "angry", "sentiment": "negative", "intensity": 0.4322, "confidence": 0.4322, "model_version": "emotion-distilroberta-v1", "created_at": "2026-08-15 11:08:27"}

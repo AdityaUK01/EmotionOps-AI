@@ -1,0 +1,1226 @@
+[0m10:59:58.772462 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220F63BD5E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220F5E2BCE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220F63BD550>]}
+
+
+============================== 10:59:58.778310 | 51453ff7-5eba-42a4-82c9-f50434af615c ==============================
+[0m10:59:58.778310 [info ] [MainThread]: Running with dbt=1.7.9
+[0m10:59:58.778310 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'debug': 'False', 'log_path': 'C:\\Users\\adity\\Downloads\\EmotionOps AI\\backend\\dbt\\emotionops_dbt\\logs', 'profiles_dir': 'C:\\Users\\adity\\.dbt', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'target_path': 'None', 'invocation_command': 'dbt debug', 'send_anonymous_usage_stats': 'True'}
+[0m10:59:58.778310 [info ] [MainThread]: dbt version: 1.7.9
+[0m10:59:58.778310 [info ] [MainThread]: python version: 3.12.0
+[0m10:59:58.778310 [info ] [MainThread]: python path: C:\Users\adity\Downloads\EmotionOps AI\backend\venv\Scripts\python.exe
+[0m10:59:58.778310 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m10:59:58.958587 [info ] [MainThread]: Using profiles dir at C:\Users\adity\.dbt
+[0m10:59:58.958587 [info ] [MainThread]: Using profiles.yml file at C:\Users\adity\.dbt\profiles.yml
+[0m10:59:58.958587 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\adity\Downloads\EmotionOps AI\backend\dbt\emotionops_dbt\dbt_project.yml
+[0m10:59:58.958587 [info ] [MainThread]: adapter type: mysql
+[0m10:59:58.958587 [info ] [MainThread]: adapter version: 1.7.0
+[0m10:59:59.045055 [info ] [MainThread]: Configuration:
+[0m10:59:59.045865 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m10:59:59.045865 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m10:59:59.045865 [info ] [MainThread]: Required dependencies:
+[0m10:59:59.045865 [debug] [MainThread]: Executing "git --help"
+[0m10:59:59.094282 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m10:59:59.101866 [debug] [MainThread]: STDERR: "b''"
+[0m10:59:59.101866 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m10:59:59.101866 [info ] [MainThread]: Connection:
+[0m10:59:59.101866 [info ] [MainThread]:   server: 127.0.0.1
+[0m10:59:59.101866 [info ] [MainThread]:   unix_socket: None
+[0m10:59:59.101866 [info ] [MainThread]:   port: 3306
+[0m10:59:59.101866 [info ] [MainThread]:   database: None
+[0m10:59:59.101866 [info ] [MainThread]:   schema: emotionops_warehouse
+[0m10:59:59.101866 [info ] [MainThread]:   user: emotionops_user
+[0m10:59:59.101866 [info ] [MainThread]: Registered adapter: mysql=1.7.0
+[0m10:59:59.107525 [debug] [MainThread]: Acquiring new mysql connection 'debug'
+[0m10:59:59.108534 [debug] [MainThread]: Using mysql connection "debug"
+[0m10:59:59.108534 [debug] [MainThread]: On debug: select 1 as id
+[0m10:59:59.108534 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:59:59.176508 [debug] [MainThread]: SQL status: SUCCESS 1 in 0.0 seconds
+[0m10:59:59.176508 [debug] [MainThread]: On debug: Close
+[0m10:59:59.176508 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m10:59:59.185911 [info ] [MainThread]: [32mAll checks passed![0m
+[0m10:59:59.185911 [debug] [MainThread]: Command `dbt debug` succeeded at 10:59:59.185911 after 0.53 seconds
+[0m10:59:59.185911 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m10:59:59.185911 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220F6AFDA60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220F6AFF710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220F63E8A10>]}
+[0m10:59:59.185911 [debug] [MainThread]: Flushing usage events
+[0m11:00:16.590995 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B199BFF80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B199BD280>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B199BD100>]}
+
+
+============================== 11:00:16.590995 | d4718088-2190-4f21-af48-1ffa8da3440f ==============================
+[0m11:00:16.590995 [info ] [MainThread]: Running with dbt=1.7.9
+[0m11:00:16.605936 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\adity\\.dbt', 'fail_fast': 'False', 'warn_error': 'None', 'log_path': 'C:\\Users\\adity\\Downloads\\EmotionOps AI\\backend\\dbt\\emotionops_dbt\\logs', 'version_check': 'True', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'log_format': 'default', 'invocation_command': 'dbt run', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m11:00:16.863634 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'd4718088-2190-4f21-af48-1ffa8da3440f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B199EE090>]}
+[0m11:00:16.926522 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'd4718088-2190-4f21-af48-1ffa8da3440f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B195740B0>]}
+[0m11:00:16.926522 [info ] [MainThread]: Registered adapter: mysql=1.7.0
+[0m11:00:16.952405 [debug] [MainThread]: checksum: 6ff0d83c3b46f350064523b4e08d9241403ad71d606ba49c4e670afba3668b39, vars: {}, profile: , target: , version: 1.7.9
+[0m11:00:16.952405 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m11:00:16.952405 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'd4718088-2190-4f21-af48-1ffa8da3440f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B1A115640>]}
+[0m11:00:18.264459 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'd4718088-2190-4f21-af48-1ffa8da3440f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B1B373230>]}
+[0m11:00:18.279722 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'd4718088-2190-4f21-af48-1ffa8da3440f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B1B386BA0>]}
+[0m11:00:18.279722 [info ] [MainThread]: Found 6 models, 0 sources, 0 exposures, 0 metrics, 375 macros, 0 groups, 0 semantic models
+[0m11:00:18.279722 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'd4718088-2190-4f21-af48-1ffa8da3440f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B1B1F90D0>]}
+[0m11:00:18.289591 [info ] [MainThread]: 
+[0m11:00:18.289591 [debug] [MainThread]: Acquiring new mysql connection 'master'
+[0m11:00:18.291598 [debug] [ThreadPool]: Acquiring new mysql connection 'list_schemas'
+[0m11:00:18.300320 [debug] [ThreadPool]: Using mysql connection "list_schemas"
+[0m11:00:18.300805 [debug] [ThreadPool]: On list_schemas: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "connection_name": "list_schemas"} */
+select distinct schema_name
+        from information_schema.schemata
+[0m11:00:18.300805 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:00:18.371031 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 0.0 seconds
+[0m11:00:18.371031 [debug] [ThreadPool]: On list_schemas: Close
+[0m11:00:18.371031 [debug] [ThreadPool]: Acquiring new mysql connection 'list_None_emotionops_warehouse'
+[0m11:00:18.371031 [debug] [ThreadPool]: Using mysql connection "list_None_emotionops_warehouse"
+[0m11:00:18.371031 [debug] [ThreadPool]: On list_None_emotionops_warehouse: BEGIN
+[0m11:00:18.371031 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:00:18.421275 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:00:18.421794 [debug] [ThreadPool]: Using mysql connection "list_None_emotionops_warehouse"
+[0m11:00:18.422313 [debug] [ThreadPool]: On list_None_emotionops_warehouse: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "connection_name": "list_None_emotionops_warehouse"} */
+select
+      null as "database",
+      table_name as name,
+      table_schema as "schema",
+      case when table_type = 'BASE TABLE' then 'table'
+           when table_type = 'VIEW' then 'view'
+           else table_type
+      end as table_type
+    from information_schema.tables
+    where table_schema = 'emotionops_warehouse'
+  
+[0m11:00:18.427114 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 0.0 seconds
+[0m11:00:18.429078 [debug] [ThreadPool]: On list_None_emotionops_warehouse: ROLLBACK
+[0m11:00:18.430087 [debug] [ThreadPool]: On list_None_emotionops_warehouse: Close
+[0m11:00:18.431013 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'd4718088-2190-4f21-af48-1ffa8da3440f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B1A0D0D40>]}
+[0m11:00:18.432369 [debug] [MainThread]: Using mysql connection "master"
+[0m11:00:18.432369 [debug] [MainThread]: On master: BEGIN
+[0m11:00:18.433284 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:00:18.469285 [debug] [MainThread]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:00:18.469285 [debug] [MainThread]: On master: COMMIT
+[0m11:00:18.469285 [debug] [MainThread]: Using mysql connection "master"
+[0m11:00:18.469285 [debug] [MainThread]: On master: COMMIT
+[0m11:00:18.469285 [debug] [MainThread]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:00:18.469285 [debug] [MainThread]: On master: Close
+[0m11:00:18.469285 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m11:00:18.469285 [info ] [MainThread]: 
+[0m11:00:18.485302 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.stg_dim_date
+[0m11:00:18.485302 [info ] [Thread-1 (]: 1 of 6 START sql view model emotionops_warehouse.stg_dim_date .................. [RUN]
+[0m11:00:18.485302 [debug] [Thread-1 (]: Acquiring new mysql connection 'model.emotionops_dbt.stg_dim_date'
+[0m11:00:18.485302 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.stg_dim_date
+[0m11:00:18.493178 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.stg_dim_date"
+[0m11:00:18.494662 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_date (compile): 11:00:18.488744 => 11:00:18.494662
+[0m11:00:18.494662 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.stg_dim_date
+[0m11:00:18.521929 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.stg_dim_date"
+[0m11:00:18.521929 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:00:18.521929 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: BEGIN
+[0m11:00:18.521929 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m11:00:18.569097 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:00:18.569097 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:00:18.569097 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_date"} */
+
+  create view `emotionops_warehouse`.`stg_dim_date__dbt_tmp`
+    
+    
+  as (
+    ﻿select date_key, full_date, year, month, day, day_of_week, day_name, is_weekend
+from emotionops_warehouse.dim_date
+  );
+[0m11:00:18.569097 [debug] [Thread-1 (]: mysql adapter: MySQL error: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '﻿select date_key, full_date, year, month, day, day_of_week, day_name, is_weeke' at line 7
+[0m11:00:18.569097 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: ROLLBACK
+[0m11:00:18.569097 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_date (execute): 11:00:18.494662 => 11:00:18.569097
+[0m11:00:18.569097 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: Close
+[0m11:00:18.704062 [debug] [Thread-1 (]: Database Error in model stg_dim_date (models\staging\stg_dim_date.sql)
+  1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '﻿select date_key, full_date, year, month, day, day_of_week, day_name, is_weeke' at line 7
+  compiled Code at target\run\emotionops_dbt\models\staging\stg_dim_date.sql
+[0m11:00:18.704062 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd4718088-2190-4f21-af48-1ffa8da3440f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B1B3B92E0>]}
+[0m11:00:18.706067 [error] [Thread-1 (]: 1 of 6 ERROR creating sql view model emotionops_warehouse.stg_dim_date ......... [[31mERROR[0m in 0.22s]
+[0m11:00:18.706067 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.stg_dim_date
+[0m11:00:18.706067 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.stg_dim_emotion
+[0m11:00:18.706067 [info ] [Thread-1 (]: 2 of 6 START sql view model emotionops_warehouse.stg_dim_emotion ............... [RUN]
+[0m11:00:18.706067 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.emotionops_dbt.stg_dim_date, now model.emotionops_dbt.stg_dim_emotion)
+[0m11:00:18.706067 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.stg_dim_emotion
+[0m11:00:18.713739 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.stg_dim_emotion"
+[0m11:00:18.713739 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_emotion (compile): 11:00:18.709722 => 11:00:18.713739
+[0m11:00:18.713739 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.stg_dim_emotion
+[0m11:00:18.719455 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.stg_dim_emotion"
+[0m11:00:18.719455 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:00:18.719455 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: BEGIN
+[0m11:00:18.719455 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:00:18.780210 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:00:18.780210 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:00:18.781209 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_emotion"} */
+
+  create view `emotionops_warehouse`.`stg_dim_emotion__dbt_tmp`
+    
+    
+  as (
+    ﻿select emotion_key, emotion_label, sentiment
+from emotionops_warehouse.dim_emotion
+  );
+[0m11:00:18.782209 [debug] [Thread-1 (]: mysql adapter: MySQL error: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '﻿select emotion_key, emotion_label, sentiment
+from emotionops_warehouse.dim_em' at line 7
+[0m11:00:18.782209 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: ROLLBACK
+[0m11:00:18.783211 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_emotion (execute): 11:00:18.713739 => 11:00:18.783211
+[0m11:00:18.783211 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: Close
+[0m11:00:18.786252 [debug] [Thread-1 (]: Database Error in model stg_dim_emotion (models\staging\stg_dim_emotion.sql)
+  1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '﻿select emotion_key, emotion_label, sentiment
+  from emotionops_warehouse.dim_em' at line 7
+  compiled Code at target\run\emotionops_dbt\models\staging\stg_dim_emotion.sql
+[0m11:00:18.786252 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd4718088-2190-4f21-af48-1ffa8da3440f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B1B3B89B0>]}
+[0m11:00:18.786252 [error] [Thread-1 (]: 2 of 6 ERROR creating sql view model emotionops_warehouse.stg_dim_emotion ...... [[31mERROR[0m in 0.08s]
+[0m11:00:18.786252 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.stg_dim_emotion
+[0m11:00:18.786252 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.stg_dim_user
+[0m11:00:18.786252 [info ] [Thread-1 (]: 3 of 6 START sql view model emotionops_warehouse.stg_dim_user .................. [RUN]
+[0m11:00:18.786252 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.emotionops_dbt.stg_dim_emotion, now model.emotionops_dbt.stg_dim_user)
+[0m11:00:18.786252 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.stg_dim_user
+[0m11:00:18.786252 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.stg_dim_user"
+[0m11:00:18.786252 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_user (compile): 11:00:18.786252 => 11:00:18.786252
+[0m11:00:18.786252 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.stg_dim_user
+[0m11:00:18.833937 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.stg_dim_user"
+[0m11:00:18.833937 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:00:18.833937 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: BEGIN
+[0m11:00:18.833937 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:00:18.885648 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:00:18.885648 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:00:18.885648 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_user"} */
+
+  create view `emotionops_warehouse`.`stg_dim_user__dbt_tmp`
+    
+    
+  as (
+    ﻿select user_key, source_user_id, email, full_name
+from emotionops_warehouse.dim_user
+  );
+[0m11:00:18.885648 [debug] [Thread-1 (]: mysql adapter: MySQL error: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '﻿select user_key, source_user_id, email, full_name
+from emotionops_warehouse.d' at line 7
+[0m11:00:18.885648 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: ROLLBACK
+[0m11:00:18.885648 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_user (execute): 11:00:18.786252 => 11:00:18.885648
+[0m11:00:18.885648 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: Close
+[0m11:00:18.885648 [debug] [Thread-1 (]: Database Error in model stg_dim_user (models\staging\stg_dim_user.sql)
+  1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '﻿select user_key, source_user_id, email, full_name
+  from emotionops_warehouse.d' at line 7
+  compiled Code at target\run\emotionops_dbt\models\staging\stg_dim_user.sql
+[0m11:00:18.885648 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd4718088-2190-4f21-af48-1ffa8da3440f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B1B80B020>]}
+[0m11:00:18.885648 [error] [Thread-1 (]: 3 of 6 ERROR creating sql view model emotionops_warehouse.stg_dim_user ......... [[31mERROR[0m in 0.10s]
+[0m11:00:18.885648 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.stg_dim_user
+[0m11:00:18.897604 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.stg_emotion_events
+[0m11:00:18.897604 [info ] [Thread-1 (]: 4 of 6 START sql view model emotionops_warehouse.stg_emotion_events ............ [RUN]
+[0m11:00:18.897604 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.emotionops_dbt.stg_dim_user, now model.emotionops_dbt.stg_emotion_events)
+[0m11:00:18.897604 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.stg_emotion_events
+[0m11:00:18.897604 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.stg_emotion_events"
+[0m11:00:18.897604 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_emotion_events (compile): 11:00:18.897604 => 11:00:18.897604
+[0m11:00:18.897604 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.stg_emotion_events
+[0m11:00:18.907293 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.stg_emotion_events"
+[0m11:00:18.907293 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:00:18.907293 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: BEGIN
+[0m11:00:18.907293 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:00:18.944918 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:00:18.944918 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:00:18.944918 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_emotion_events"} */
+
+  create view `emotionops_warehouse`.`stg_emotion_events__dbt_tmp`
+    
+    
+  as (
+    ﻿select
+    event_key,
+    source_event_id,
+    date_key,
+    user_key,
+    emotion_key,
+    message_id,
+    conversation_id,
+    intensity,
+    confidence,
+    model_version,
+    created_at
+from emotionops_warehouse.fact_emotion_events
+  );
+[0m11:00:18.944918 [debug] [Thread-1 (]: mysql adapter: MySQL error: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '﻿select
+    event_key,
+    source_event_id,
+    date_key,
+    user_key,
+    em' at line 7
+[0m11:00:18.944918 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: ROLLBACK
+[0m11:00:18.944918 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_emotion_events (execute): 11:00:18.897604 => 11:00:18.944918
+[0m11:00:18.944918 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: Close
+[0m11:00:18.960861 [debug] [Thread-1 (]: Database Error in model stg_emotion_events (models\staging\stg_emotion_events.sql)
+  1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '﻿select
+      event_key,
+      source_event_id,
+      date_key,
+      user_key,
+      em' at line 7
+  compiled Code at target\run\emotionops_dbt\models\staging\stg_emotion_events.sql
+[0m11:00:18.960861 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'd4718088-2190-4f21-af48-1ffa8da3440f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B1B39C0B0>]}
+[0m11:00:18.960861 [error] [Thread-1 (]: 4 of 6 ERROR creating sql view model emotionops_warehouse.stg_emotion_events ... [[31mERROR[0m in 0.06s]
+[0m11:00:18.960861 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.stg_emotion_events
+[0m11:00:18.960861 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.mart_daily_emotion_trends
+[0m11:00:18.960861 [info ] [Thread-1 (]: 5 of 6 SKIP relation emotionops_warehouse.mart_daily_emotion_trends ............ [[33mSKIP[0m]
+[0m11:00:18.960861 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.mart_daily_emotion_trends
+[0m11:00:18.960861 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.mart_user_emotion_summary
+[0m11:00:18.960861 [info ] [Thread-1 (]: 6 of 6 SKIP relation emotionops_warehouse.mart_user_emotion_summary ............ [[33mSKIP[0m]
+[0m11:00:18.960861 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.mart_user_emotion_summary
+[0m11:00:18.960861 [debug] [MainThread]: Using mysql connection "master"
+[0m11:00:18.960861 [debug] [MainThread]: On master: BEGIN
+[0m11:00:18.960861 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m11:00:19.007885 [debug] [MainThread]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:00:19.007885 [debug] [MainThread]: On master: COMMIT
+[0m11:00:19.007885 [debug] [MainThread]: Using mysql connection "master"
+[0m11:00:19.007885 [debug] [MainThread]: On master: COMMIT
+[0m11:00:19.019276 [debug] [MainThread]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:00:19.019276 [debug] [MainThread]: On master: Close
+[0m11:00:19.019276 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:00:19.019276 [debug] [MainThread]: Connection 'list_schemas' was properly closed.
+[0m11:00:19.019276 [debug] [MainThread]: Connection 'list_None_emotionops_warehouse' was properly closed.
+[0m11:00:19.019276 [debug] [MainThread]: Connection 'model.emotionops_dbt.stg_emotion_events' was properly closed.
+[0m11:00:19.019276 [info ] [MainThread]: 
+[0m11:00:19.023972 [info ] [MainThread]: Finished running 4 view models, 2 table models in 0 hours 0 minutes and 0.73 seconds (0.73s).
+[0m11:00:19.023972 [debug] [MainThread]: Command end result
+[0m11:00:19.023972 [info ] [MainThread]: 
+[0m11:00:19.023972 [info ] [MainThread]: [31mCompleted with 4 errors and 0 warnings:[0m
+[0m11:00:19.023972 [info ] [MainThread]: 
+[0m11:00:19.034623 [error] [MainThread]:   Database Error in model stg_dim_date (models\staging\stg_dim_date.sql)
+  1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '﻿select date_key, full_date, year, month, day, day_of_week, day_name, is_weeke' at line 7
+  compiled Code at target\run\emotionops_dbt\models\staging\stg_dim_date.sql
+[0m11:00:19.035633 [info ] [MainThread]: 
+[0m11:00:19.035633 [error] [MainThread]:   Database Error in model stg_dim_emotion (models\staging\stg_dim_emotion.sql)
+  1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '﻿select emotion_key, emotion_label, sentiment
+  from emotionops_warehouse.dim_em' at line 7
+  compiled Code at target\run\emotionops_dbt\models\staging\stg_dim_emotion.sql
+[0m11:00:19.036629 [info ] [MainThread]: 
+[0m11:00:19.036629 [error] [MainThread]:   Database Error in model stg_dim_user (models\staging\stg_dim_user.sql)
+  1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '﻿select user_key, source_user_id, email, full_name
+  from emotionops_warehouse.d' at line 7
+  compiled Code at target\run\emotionops_dbt\models\staging\stg_dim_user.sql
+[0m11:00:19.037629 [info ] [MainThread]: 
+[0m11:00:19.037629 [error] [MainThread]:   Database Error in model stg_emotion_events (models\staging\stg_emotion_events.sql)
+  1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '﻿select
+      event_key,
+      source_event_id,
+      date_key,
+      user_key,
+      em' at line 7
+  compiled Code at target\run\emotionops_dbt\models\staging\stg_emotion_events.sql
+[0m11:00:19.038628 [info ] [MainThread]: 
+[0m11:00:19.038628 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=4 SKIP=2 TOTAL=6
+[0m11:00:19.039630 [debug] [MainThread]: Command `dbt run` failed at 11:00:19.039630 after 2.53 seconds
+[0m11:00:19.040641 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B133CD4F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B199BFF80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019B1B80BB90>]}
+[0m11:00:19.040641 [debug] [MainThread]: Flushing usage events
+[0m11:00:59.397921 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000196FF47F020>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000196FF5C3CE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000196FF6B2E70>]}
+
+
+============================== 11:00:59.414104 | ae7c0a2e-f26b-4154-ac57-2e15417c160c ==============================
+[0m11:00:59.414104 [info ] [MainThread]: Running with dbt=1.7.9
+[0m11:00:59.416112 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\adity\\.dbt', 'version_check': 'True', 'debug': 'False', 'log_path': 'C:\\Users\\adity\\Downloads\\EmotionOps AI\\backend\\dbt\\emotionops_dbt\\logs', 'fail_fast': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'invocation_command': 'dbt run', 'introspect': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m11:00:59.657077 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ae7c0a2e-f26b-4154-ac57-2e15417c160c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000196FF6FD7F0>]}
+[0m11:00:59.735810 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'ae7c0a2e-f26b-4154-ac57-2e15417c160c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000196FFB244D0>]}
+[0m11:00:59.735810 [info ] [MainThread]: Registered adapter: mysql=1.7.0
+[0m11:00:59.758434 [debug] [MainThread]: checksum: 6ff0d83c3b46f350064523b4e08d9241403ad71d606ba49c4e670afba3668b39, vars: {}, profile: , target: , version: 1.7.9
+[0m11:00:59.815963 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 6 files changed.
+[0m11:00:59.815963 [debug] [MainThread]: Partial parsing: updated file: emotionops_dbt://models\staging\stg_emotion_events.sql
+[0m11:00:59.815963 [debug] [MainThread]: Partial parsing: updated file: emotionops_dbt://models\marts\mart_daily_emotion_trends.sql
+[0m11:00:59.815963 [debug] [MainThread]: Partial parsing: updated file: emotionops_dbt://models\staging\stg_dim_date.sql
+[0m11:00:59.815963 [debug] [MainThread]: Partial parsing: updated file: emotionops_dbt://models\staging\stg_dim_user.sql
+[0m11:00:59.815963 [debug] [MainThread]: Partial parsing: updated file: emotionops_dbt://models\marts\mart_user_emotion_summary.sql
+[0m11:00:59.815963 [debug] [MainThread]: Partial parsing: updated file: emotionops_dbt://models\staging\stg_dim_emotion.sql
+[0m11:00:59.968836 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'ae7c0a2e-f26b-4154-ac57-2e15417c160c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019680FF9DF0>]}
+[0m11:00:59.975858 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'ae7c0a2e-f26b-4154-ac57-2e15417c160c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000196FFEE8980>]}
+[0m11:00:59.975858 [info ] [MainThread]: Found 6 models, 0 sources, 0 exposures, 0 metrics, 375 macros, 0 groups, 0 semantic models
+[0m11:00:59.975858 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ae7c0a2e-f26b-4154-ac57-2e15417c160c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019681036AB0>]}
+[0m11:00:59.975858 [info ] [MainThread]: 
+[0m11:00:59.975858 [debug] [MainThread]: Acquiring new mysql connection 'master'
+[0m11:00:59.975858 [debug] [ThreadPool]: Acquiring new mysql connection 'list_schemas'
+[0m11:00:59.993658 [debug] [ThreadPool]: Using mysql connection "list_schemas"
+[0m11:00:59.994740 [debug] [ThreadPool]: On list_schemas: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "connection_name": "list_schemas"} */
+select distinct schema_name
+        from information_schema.schemata
+[0m11:00:59.995452 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:01:00.053838 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 0.0 seconds
+[0m11:01:00.053838 [debug] [ThreadPool]: On list_schemas: Close
+[0m11:01:00.053838 [debug] [ThreadPool]: Acquiring new mysql connection 'list_None_emotionops_warehouse'
+[0m11:01:00.053838 [debug] [ThreadPool]: Using mysql connection "list_None_emotionops_warehouse"
+[0m11:01:00.053838 [debug] [ThreadPool]: On list_None_emotionops_warehouse: BEGIN
+[0m11:01:00.053838 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:01:00.110963 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.110963 [debug] [ThreadPool]: Using mysql connection "list_None_emotionops_warehouse"
+[0m11:01:00.110963 [debug] [ThreadPool]: On list_None_emotionops_warehouse: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "connection_name": "list_None_emotionops_warehouse"} */
+select
+      null as "database",
+      table_name as name,
+      table_schema as "schema",
+      case when table_type = 'BASE TABLE' then 'table'
+           when table_type = 'VIEW' then 'view'
+           else table_type
+      end as table_type
+    from information_schema.tables
+    where table_schema = 'emotionops_warehouse'
+  
+[0m11:01:00.114087 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 0.0 seconds
+[0m11:01:00.114087 [debug] [ThreadPool]: On list_None_emotionops_warehouse: ROLLBACK
+[0m11:01:00.114087 [debug] [ThreadPool]: On list_None_emotionops_warehouse: Close
+[0m11:01:00.117686 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ae7c0a2e-f26b-4154-ac57-2e15417c160c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019681135AC0>]}
+[0m11:01:00.117686 [debug] [MainThread]: Using mysql connection "master"
+[0m11:01:00.117686 [debug] [MainThread]: On master: BEGIN
+[0m11:01:00.117686 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:01:00.149329 [debug] [MainThread]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.149329 [debug] [MainThread]: On master: COMMIT
+[0m11:01:00.165077 [debug] [MainThread]: Using mysql connection "master"
+[0m11:01:00.165077 [debug] [MainThread]: On master: COMMIT
+[0m11:01:00.165077 [debug] [MainThread]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.165077 [debug] [MainThread]: On master: Close
+[0m11:01:00.165077 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m11:01:00.165077 [info ] [MainThread]: 
+[0m11:01:00.165077 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.stg_dim_date
+[0m11:01:00.165077 [info ] [Thread-1 (]: 1 of 6 START sql view model emotionops_warehouse.stg_dim_date .................. [RUN]
+[0m11:01:00.165077 [debug] [Thread-1 (]: Acquiring new mysql connection 'model.emotionops_dbt.stg_dim_date'
+[0m11:01:00.173892 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.stg_dim_date
+[0m11:01:00.178905 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.stg_dim_date"
+[0m11:01:00.180905 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_date (compile): 11:01:00.173892 => 11:01:00.179904
+[0m11:01:00.180905 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.stg_dim_date
+[0m11:01:00.225276 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.stg_dim_date"
+[0m11:01:00.225276 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:01:00.225276 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: BEGIN
+[0m11:01:00.225276 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m11:01:00.265155 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.265155 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:01:00.265155 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_date"} */
+
+  create view `emotionops_warehouse`.`stg_dim_date__dbt_tmp`
+    
+    
+  as (
+    select date_key, full_date, year, month, day, day_of_week, day_name, is_weekend
+from emotionops_warehouse.dim_date
+  );
+[0m11:01:00.281015 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.281015 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:01:00.281015 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_date"} */
+
+    drop view if exists `emotionops_warehouse`.`stg_dim_date` cascade
+  
+[0m11:01:00.281015 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.281015 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:01:00.281015 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_date"} */
+
+    rename table `emotionops_warehouse`.`stg_dim_date__dbt_tmp` to `emotionops_warehouse`.`stg_dim_date`
+  
+[0m11:01:00.297108 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.314139 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: COMMIT
+[0m11:01:00.314139 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:01:00.314139 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: COMMIT
+[0m11:01:00.320065 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.324076 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:01:00.324076 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_date"} */
+drop view if exists `emotionops_warehouse`.`stg_dim_date__dbt_backup`
+[0m11:01:00.326080 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.328085 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_date (execute): 11:01:00.181900 => 11:01:00.328085
+[0m11:01:00.328085 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: Close
+[0m11:01:00.329088 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ae7c0a2e-f26b-4154-ac57-2e15417c160c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000196811055E0>]}
+[0m11:01:00.329088 [info ] [Thread-1 (]: 1 of 6 OK created sql view model emotionops_warehouse.stg_dim_date ............. [[32mSUCCESS 0[0m in 0.16s]
+[0m11:01:00.329088 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.stg_dim_date
+[0m11:01:00.329088 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.stg_dim_emotion
+[0m11:01:00.329088 [info ] [Thread-1 (]: 2 of 6 START sql view model emotionops_warehouse.stg_dim_emotion ............... [RUN]
+[0m11:01:00.329088 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.emotionops_dbt.stg_dim_date, now model.emotionops_dbt.stg_dim_emotion)
+[0m11:01:00.329088 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.stg_dim_emotion
+[0m11:01:00.329088 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.stg_dim_emotion"
+[0m11:01:00.329088 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_emotion (compile): 11:01:00.329088 => 11:01:00.329088
+[0m11:01:00.329088 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.stg_dim_emotion
+[0m11:01:00.329088 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.stg_dim_emotion"
+[0m11:01:00.329088 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:01:00.329088 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: BEGIN
+[0m11:01:00.329088 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:01:00.383338 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.383338 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:01:00.383338 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_emotion"} */
+
+  create view `emotionops_warehouse`.`stg_dim_emotion__dbt_tmp`
+    
+    
+  as (
+    select emotion_key, emotion_label, sentiment
+from emotionops_warehouse.dim_emotion
+  );
+[0m11:01:00.414141 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.415193 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:01:00.415193 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_emotion"} */
+
+    drop view if exists `emotionops_warehouse`.`stg_dim_emotion` cascade
+  
+[0m11:01:00.415193 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.415193 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:01:00.415193 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_emotion"} */
+
+    rename table `emotionops_warehouse`.`stg_dim_emotion__dbt_tmp` to `emotionops_warehouse`.`stg_dim_emotion`
+  
+[0m11:01:00.415193 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.415193 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: COMMIT
+[0m11:01:00.415193 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:01:00.415193 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: COMMIT
+[0m11:01:00.415193 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.415193 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:01:00.415193 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_emotion"} */
+drop view if exists `emotionops_warehouse`.`stg_dim_emotion__dbt_backup`
+[0m11:01:00.433115 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.435120 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_emotion (execute): 11:01:00.329088 => 11:01:00.435120
+[0m11:01:00.435120 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: Close
+[0m11:01:00.435120 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ae7c0a2e-f26b-4154-ac57-2e15417c160c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019681122F60>]}
+[0m11:01:00.437125 [info ] [Thread-1 (]: 2 of 6 OK created sql view model emotionops_warehouse.stg_dim_emotion .......... [[32mSUCCESS 0[0m in 0.11s]
+[0m11:01:00.437125 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.stg_dim_emotion
+[0m11:01:00.438560 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.stg_dim_user
+[0m11:01:00.438883 [info ] [Thread-1 (]: 3 of 6 START sql view model emotionops_warehouse.stg_dim_user .................. [RUN]
+[0m11:01:00.438883 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.emotionops_dbt.stg_dim_emotion, now model.emotionops_dbt.stg_dim_user)
+[0m11:01:00.438883 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.stg_dim_user
+[0m11:01:00.438883 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.stg_dim_user"
+[0m11:01:00.438883 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_user (compile): 11:01:00.438883 => 11:01:00.438883
+[0m11:01:00.438883 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.stg_dim_user
+[0m11:01:00.447680 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.stg_dim_user"
+[0m11:01:00.448665 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:01:00.449639 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: BEGIN
+[0m11:01:00.449639 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:01:00.495909 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.495909 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:01:00.495909 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_user"} */
+
+  create view `emotionops_warehouse`.`stg_dim_user__dbt_tmp`
+    
+    
+  as (
+    select user_key, source_user_id, email, full_name
+from emotionops_warehouse.dim_user
+  );
+[0m11:01:00.499917 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.503289 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:01:00.503289 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_user"} */
+
+    drop view if exists `emotionops_warehouse`.`stg_dim_user` cascade
+  
+[0m11:01:00.503289 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.503289 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:01:00.503289 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_user"} */
+
+    rename table `emotionops_warehouse`.`stg_dim_user__dbt_tmp` to `emotionops_warehouse`.`stg_dim_user`
+  
+[0m11:01:00.503289 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.514402 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: COMMIT
+[0m11:01:00.514402 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:01:00.514402 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: COMMIT
+[0m11:01:00.514402 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.518997 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:01:00.518997 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_user"} */
+drop view if exists `emotionops_warehouse`.`stg_dim_user__dbt_backup`
+[0m11:01:00.518997 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.518997 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_user (execute): 11:01:00.438883 => 11:01:00.518997
+[0m11:01:00.518997 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: Close
+[0m11:01:00.518997 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ae7c0a2e-f26b-4154-ac57-2e15417c160c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000196811B0E00>]}
+[0m11:01:00.518997 [info ] [Thread-1 (]: 3 of 6 OK created sql view model emotionops_warehouse.stg_dim_user ............. [[32mSUCCESS 0[0m in 0.08s]
+[0m11:01:00.518997 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.stg_dim_user
+[0m11:01:00.518997 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.stg_emotion_events
+[0m11:01:00.518997 [info ] [Thread-1 (]: 4 of 6 START sql view model emotionops_warehouse.stg_emotion_events ............ [RUN]
+[0m11:01:00.518997 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.emotionops_dbt.stg_dim_user, now model.emotionops_dbt.stg_emotion_events)
+[0m11:01:00.518997 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.stg_emotion_events
+[0m11:01:00.518997 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.stg_emotion_events"
+[0m11:01:00.535070 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_emotion_events (compile): 11:01:00.518997 => 11:01:00.535070
+[0m11:01:00.535070 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.stg_emotion_events
+[0m11:01:00.540035 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.stg_emotion_events"
+[0m11:01:00.542086 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:01:00.543160 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: BEGIN
+[0m11:01:00.543667 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:01:00.589325 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.589325 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:01:00.589325 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_emotion_events"} */
+
+  create view `emotionops_warehouse`.`stg_emotion_events__dbt_tmp`
+    
+    
+  as (
+    select
+    event_key,
+    source_event_id,
+    date_key,
+    user_key,
+    emotion_key,
+    message_id,
+    conversation_id,
+    intensity,
+    confidence,
+    model_version,
+    created_at
+from emotionops_warehouse.fact_emotion_events
+  );
+[0m11:01:00.595890 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.597897 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:01:00.599905 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_emotion_events"} */
+
+    drop view if exists `emotionops_warehouse`.`stg_emotion_events` cascade
+  
+[0m11:01:00.601914 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.601914 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:01:00.601914 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_emotion_events"} */
+
+    rename table `emotionops_warehouse`.`stg_emotion_events__dbt_tmp` to `emotionops_warehouse`.`stg_emotion_events`
+  
+[0m11:01:00.601914 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.601914 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: COMMIT
+[0m11:01:00.601914 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:01:00.601914 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: COMMIT
+[0m11:01:00.601914 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.601914 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:01:00.614844 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_emotion_events"} */
+drop view if exists `emotionops_warehouse`.`stg_emotion_events__dbt_backup`
+[0m11:01:00.614844 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.617688 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_emotion_events (execute): 11:01:00.536779 => 11:01:00.617688
+[0m11:01:00.617688 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: Close
+[0m11:01:00.619698 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ae7c0a2e-f26b-4154-ac57-2e15417c160c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000196811B0D40>]}
+[0m11:01:00.620708 [info ] [Thread-1 (]: 4 of 6 OK created sql view model emotionops_warehouse.stg_emotion_events ....... [[32mSUCCESS 0[0m in 0.10s]
+[0m11:01:00.620708 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.stg_emotion_events
+[0m11:01:00.622715 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.mart_daily_emotion_trends
+[0m11:01:00.622715 [info ] [Thread-1 (]: 5 of 6 START sql table model emotionops_warehouse.mart_daily_emotion_trends .... [RUN]
+[0m11:01:00.624722 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.emotionops_dbt.stg_emotion_events, now model.emotionops_dbt.mart_daily_emotion_trends)
+[0m11:01:00.624722 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.mart_daily_emotion_trends
+[0m11:01:00.626728 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:01:00.626728 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.mart_daily_emotion_trends (compile): 11:01:00.624722 => 11:01:00.626728
+[0m11:01:00.626728 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.mart_daily_emotion_trends
+[0m11:01:00.646782 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:01:00.646782 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:01:00.646782 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: BEGIN
+[0m11:01:00.646782 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:01:00.683787 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.683787 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:01:00.683787 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_daily_emotion_trends"} */
+
+  
+    
+
+  create  table
+    `emotionops_warehouse`.`mart_daily_emotion_trends__dbt_tmp`
+    
+    
+      as
+    
+    (
+      select
+    d.full_date,
+    d.day_name,
+    d.is_weekend,
+    e.emotion_label,
+    e.sentiment,
+    count(*) as event_count,
+    round(avg(f.confidence), 4) as avg_confidence,
+    round(avg(f.intensity), 4) as avg_intensity
+from `emotionops_warehouse`.`stg_emotion_events` f
+join `emotionops_warehouse`.`stg_dim_date` d on f.date_key = d.date_key
+join `emotionops_warehouse`.`stg_dim_emotion` e on f.emotion_key = e.emotion_key
+group by d.full_date, d.day_name, d.is_weekend, e.emotion_label, e.sentiment
+    )
+
+  
+[0m11:01:00.731013 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 0.0 seconds
+[0m11:01:00.731013 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:01:00.731013 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_daily_emotion_trends"} */
+
+    drop table if exists `emotionops_warehouse`.`mart_daily_emotion_trends` cascade
+  
+[0m11:01:00.731013 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.731013 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:01:00.731013 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_daily_emotion_trends"} */
+
+    rename table `emotionops_warehouse`.`mart_daily_emotion_trends__dbt_tmp` to `emotionops_warehouse`.`mart_daily_emotion_trends`
+  
+[0m11:01:00.751518 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.757904 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: COMMIT
+[0m11:01:00.757904 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:01:00.757904 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: COMMIT
+[0m11:01:00.757904 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.757904 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:01:00.757904 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_daily_emotion_trends"} */
+drop table if exists `emotionops_warehouse`.`mart_daily_emotion_trends__dbt_backup`
+[0m11:01:00.766010 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.766998 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.mart_daily_emotion_trends (execute): 11:01:00.626728 => 11:01:00.766998
+[0m11:01:00.768001 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: Close
+[0m11:01:00.768996 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ae7c0a2e-f26b-4154-ac57-2e15417c160c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000196811B0CB0>]}
+[0m11:01:00.769996 [info ] [Thread-1 (]: 5 of 6 OK created sql table model emotionops_warehouse.mart_daily_emotion_trends  [[32mSUCCESS 1[0m in 0.15s]
+[0m11:01:00.770996 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.mart_daily_emotion_trends
+[0m11:01:00.770996 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.mart_user_emotion_summary
+[0m11:01:00.771901 [info ] [Thread-1 (]: 6 of 6 START sql table model emotionops_warehouse.mart_user_emotion_summary .... [RUN]
+[0m11:01:00.772995 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.emotionops_dbt.mart_daily_emotion_trends, now model.emotionops_dbt.mart_user_emotion_summary)
+[0m11:01:00.774000 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.mart_user_emotion_summary
+[0m11:01:00.777000 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:01:00.777994 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.mart_user_emotion_summary (compile): 11:01:00.774000 => 11:01:00.777994
+[0m11:01:00.778995 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.mart_user_emotion_summary
+[0m11:01:00.778995 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:01:00.778995 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:01:00.778995 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: BEGIN
+[0m11:01:00.778995 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:01:00.821213 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.836994 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:01:00.836994 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_user_emotion_summary"} */
+
+  
+    
+
+  create  table
+    `emotionops_warehouse`.`mart_user_emotion_summary__dbt_tmp`
+    
+    
+      as
+    
+    (
+      select
+    u.email,
+    u.full_name,
+    count(*) as total_events,
+    round(avg(f.confidence), 4) as avg_confidence,
+    sum(case when e.sentiment = 'positive' then 1 else 0 end) as positive_count,
+    sum(case when e.sentiment = 'negative' then 1 else 0 end) as negative_count,
+    sum(case when e.sentiment = 'neutral' then 1 else 0 end) as neutral_count,
+    round(100.0 * sum(case when e.sentiment = 'positive' then 1 else 0 end) / count(*), 1) as positive_pct,
+    round(100.0 * sum(case when e.sentiment = 'negative' then 1 else 0 end) / count(*), 1) as negative_pct
+from `emotionops_warehouse`.`stg_emotion_events` f
+join `emotionops_warehouse`.`stg_dim_user` u on f.user_key = u.user_key
+join `emotionops_warehouse`.`stg_dim_emotion` e on f.emotion_key = e.emotion_key
+group by u.email, u.full_name
+    )
+
+  
+[0m11:01:00.854952 [debug] [Thread-1 (]: SQL status: SUCCESS 1 in 0.0 seconds
+[0m11:01:00.854952 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:01:00.854952 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_user_emotion_summary"} */
+
+    drop table if exists `emotionops_warehouse`.`mart_user_emotion_summary` cascade
+  
+[0m11:01:00.854952 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.854952 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:01:00.854952 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_user_emotion_summary"} */
+
+    rename table `emotionops_warehouse`.`mart_user_emotion_summary__dbt_tmp` to `emotionops_warehouse`.`mart_user_emotion_summary`
+  
+[0m11:01:00.870804 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.870804 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: COMMIT
+[0m11:01:00.870804 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:01:00.870804 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: COMMIT
+[0m11:01:00.870804 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.870804 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:01:00.870804 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_user_emotion_summary"} */
+drop table if exists `emotionops_warehouse`.`mart_user_emotion_summary__dbt_backup`
+[0m11:01:00.870804 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.884985 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.mart_user_emotion_summary (execute): 11:01:00.778995 => 11:01:00.884985
+[0m11:01:00.884985 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: Close
+[0m11:01:00.884985 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ae7c0a2e-f26b-4154-ac57-2e15417c160c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000196815252E0>]}
+[0m11:01:00.884985 [info ] [Thread-1 (]: 6 of 6 OK created sql table model emotionops_warehouse.mart_user_emotion_summary  [[32mSUCCESS 1[0m in 0.11s]
+[0m11:01:00.884985 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.mart_user_emotion_summary
+[0m11:01:00.884985 [debug] [MainThread]: Using mysql connection "master"
+[0m11:01:00.884985 [debug] [MainThread]: On master: BEGIN
+[0m11:01:00.884985 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m11:01:00.931617 [debug] [MainThread]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.931617 [debug] [MainThread]: On master: COMMIT
+[0m11:01:00.931617 [debug] [MainThread]: Using mysql connection "master"
+[0m11:01:00.940922 [debug] [MainThread]: On master: COMMIT
+[0m11:01:00.940922 [debug] [MainThread]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:01:00.940922 [debug] [MainThread]: On master: Close
+[0m11:01:00.940922 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:01:00.944129 [debug] [MainThread]: Connection 'list_schemas' was properly closed.
+[0m11:01:00.944129 [debug] [MainThread]: Connection 'list_None_emotionops_warehouse' was properly closed.
+[0m11:01:00.944129 [debug] [MainThread]: Connection 'model.emotionops_dbt.mart_user_emotion_summary' was properly closed.
+[0m11:01:00.946136 [info ] [MainThread]: 
+[0m11:01:00.947655 [info ] [MainThread]: Finished running 4 view models, 2 table models in 0 hours 0 minutes and 0.97 seconds (0.97s).
+[0m11:01:00.947655 [debug] [MainThread]: Command end result
+[0m11:01:00.947655 [info ] [MainThread]: 
+[0m11:01:00.947655 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m11:01:00.947655 [info ] [MainThread]: 
+[0m11:01:00.959275 [info ] [MainThread]: Done. PASS=6 WARN=0 ERROR=0 SKIP=0 TOTAL=6
+[0m11:01:00.960660 [debug] [MainThread]: Command `dbt run` succeeded at 11:01:00.960660 after 1.67 seconds
+[0m11:01:00.961449 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000196FF5C3CE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000196FF6B16D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000196FF6B1490>]}
+[0m11:01:00.961449 [debug] [MainThread]: Flushing usage events
+[0m11:10:50.615351 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFAA36D2E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFAA36E5D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFAA36CF80>]}
+
+
+============================== 11:10:50.620970 | cc3f5046-4697-4b98-bafc-3c6f16b62fba ==============================
+[0m11:10:50.620970 [info ] [MainThread]: Running with dbt=1.7.9
+[0m11:10:50.622486 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\adity\\.dbt', 'version_check': 'True', 'warn_error': 'None', 'log_path': 'C:\\Users\\adity\\Downloads\\EmotionOps AI\\backend\\dbt\\emotionops_dbt\\logs', 'debug': 'False', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt run', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m11:10:50.873758 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'cc3f5046-4697-4b98-bafc-3c6f16b62fba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFAA66A3F0>]}
+[0m11:10:50.937459 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'cc3f5046-4697-4b98-bafc-3c6f16b62fba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFAA38E1E0>]}
+[0m11:10:50.937459 [info ] [MainThread]: Registered adapter: mysql=1.7.0
+[0m11:10:50.958443 [debug] [MainThread]: checksum: 6ff0d83c3b46f350064523b4e08d9241403ad71d606ba49c4e670afba3668b39, vars: {}, profile: , target: , version: 1.7.9
+[0m11:10:51.792802 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m11:10:51.792802 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m11:10:51.792802 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'cc3f5046-4697-4b98-bafc-3c6f16b62fba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFAA9BF0E0>]}
+[0m11:10:51.806652 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'cc3f5046-4697-4b98-bafc-3c6f16b62fba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFABBB8D10>]}
+[0m11:10:51.806652 [info ] [MainThread]: Found 6 models, 0 sources, 0 exposures, 0 metrics, 375 macros, 0 groups, 0 semantic models
+[0m11:10:51.806652 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'cc3f5046-4697-4b98-bafc-3c6f16b62fba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFAAA30260>]}
+[0m11:10:51.821615 [info ] [MainThread]: 
+[0m11:10:51.821615 [debug] [MainThread]: Acquiring new mysql connection 'master'
+[0m11:10:51.821615 [debug] [ThreadPool]: Acquiring new mysql connection 'list_schemas'
+[0m11:10:51.824901 [debug] [ThreadPool]: Using mysql connection "list_schemas"
+[0m11:10:51.824901 [debug] [ThreadPool]: On list_schemas: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "connection_name": "list_schemas"} */
+select distinct schema_name
+        from information_schema.schemata
+[0m11:10:51.824901 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:10:51.885334 [debug] [ThreadPool]: SQL status: SUCCESS 4 in 0.0 seconds
+[0m11:10:51.901310 [debug] [ThreadPool]: On list_schemas: Close
+[0m11:10:51.901310 [debug] [ThreadPool]: Acquiring new mysql connection 'list_None_emotionops_warehouse'
+[0m11:10:51.901310 [debug] [ThreadPool]: Using mysql connection "list_None_emotionops_warehouse"
+[0m11:10:51.901310 [debug] [ThreadPool]: On list_None_emotionops_warehouse: BEGIN
+[0m11:10:51.901310 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m11:10:51.948677 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:51.948677 [debug] [ThreadPool]: Using mysql connection "list_None_emotionops_warehouse"
+[0m11:10:51.948677 [debug] [ThreadPool]: On list_None_emotionops_warehouse: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "connection_name": "list_None_emotionops_warehouse"} */
+select
+      null as "database",
+      table_name as name,
+      table_schema as "schema",
+      case when table_type = 'BASE TABLE' then 'table'
+           when table_type = 'VIEW' then 'view'
+           else table_type
+      end as table_type
+    from information_schema.tables
+    where table_schema = 'emotionops_warehouse'
+  
+[0m11:10:51.948677 [debug] [ThreadPool]: SQL status: SUCCESS 10 in 0.0 seconds
+[0m11:10:51.948677 [debug] [ThreadPool]: On list_None_emotionops_warehouse: ROLLBACK
+[0m11:10:51.948677 [debug] [ThreadPool]: On list_None_emotionops_warehouse: Close
+[0m11:10:51.948677 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'cc3f5046-4697-4b98-bafc-3c6f16b62fba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFAAB1B830>]}
+[0m11:10:51.948677 [debug] [MainThread]: Using mysql connection "master"
+[0m11:10:51.948677 [debug] [MainThread]: On master: BEGIN
+[0m11:10:51.948677 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m11:10:51.996305 [debug] [MainThread]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:51.996305 [debug] [MainThread]: On master: COMMIT
+[0m11:10:51.996305 [debug] [MainThread]: Using mysql connection "master"
+[0m11:10:51.996305 [debug] [MainThread]: On master: COMMIT
+[0m11:10:51.996305 [debug] [MainThread]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:51.996305 [debug] [MainThread]: On master: Close
+[0m11:10:51.996305 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m11:10:51.996305 [info ] [MainThread]: 
+[0m11:10:52.012426 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.stg_dim_date
+[0m11:10:52.012426 [info ] [Thread-1 (]: 1 of 6 START sql view model emotionops_warehouse.stg_dim_date .................. [RUN]
+[0m11:10:52.012426 [debug] [Thread-1 (]: Acquiring new mysql connection 'model.emotionops_dbt.stg_dim_date'
+[0m11:10:52.016828 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.stg_dim_date
+[0m11:10:52.022380 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.stg_dim_date"
+[0m11:10:52.022380 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_date (compile): 11:10:52.016828 => 11:10:52.022380
+[0m11:10:52.022380 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.stg_dim_date
+[0m11:10:52.049806 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.stg_dim_date"
+[0m11:10:52.056891 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:10:52.056891 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: BEGIN
+[0m11:10:52.056891 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m11:10:52.098627 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.098627 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:10:52.104963 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_date"} */
+
+  create view `emotionops_warehouse`.`stg_dim_date__dbt_tmp`
+    
+    
+  as (
+    select date_key, full_date, year, month, day, day_of_week, day_name, is_weekend
+from emotionops_warehouse.dim_date
+  );
+[0m11:10:52.105689 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.112779 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:10:52.112779 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_date"} */
+
+    drop view if exists `emotionops_warehouse`.`stg_dim_date__dbt_backup` cascade
+  
+[0m11:10:52.119476 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.119476 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:10:52.121001 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_date"} */
+
+    rename table `emotionops_warehouse`.`stg_dim_date` to `emotionops_warehouse`.`stg_dim_date__dbt_backup`
+  
+[0m11:10:52.121001 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.126833 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:10:52.127826 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_date"} */
+
+    drop view if exists `emotionops_warehouse`.`stg_dim_date` cascade
+  
+[0m11:10:52.129823 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.130816 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:10:52.130816 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_date"} */
+
+    rename table `emotionops_warehouse`.`stg_dim_date__dbt_tmp` to `emotionops_warehouse`.`stg_dim_date`
+  
+[0m11:10:52.135727 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.149712 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: COMMIT
+[0m11:10:52.150710 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:10:52.150710 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: COMMIT
+[0m11:10:52.151717 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.153723 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_date"
+[0m11:10:52.153723 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_date"} */
+drop view if exists `emotionops_warehouse`.`stg_dim_date__dbt_backup`
+[0m11:10:52.153723 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.153723 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_date (execute): 11:10:52.025428 => 11:10:52.153723
+[0m11:10:52.153723 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_date: Close
+[0m11:10:52.153723 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'cc3f5046-4697-4b98-bafc-3c6f16b62fba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFABC84D70>]}
+[0m11:10:52.153723 [info ] [Thread-1 (]: 1 of 6 OK created sql view model emotionops_warehouse.stg_dim_date ............. [[32mSUCCESS 0[0m in 0.14s]
+[0m11:10:52.153723 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.stg_dim_date
+[0m11:10:52.153723 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.stg_dim_emotion
+[0m11:10:52.153723 [info ] [Thread-1 (]: 2 of 6 START sql view model emotionops_warehouse.stg_dim_emotion ............... [RUN]
+[0m11:10:52.153723 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.emotionops_dbt.stg_dim_date, now model.emotionops_dbt.stg_dim_emotion)
+[0m11:10:52.153723 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.stg_dim_emotion
+[0m11:10:52.169849 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.stg_dim_emotion"
+[0m11:10:52.169849 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_emotion (compile): 11:10:52.153723 => 11:10:52.169849
+[0m11:10:52.169849 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.stg_dim_emotion
+[0m11:10:52.169849 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.stg_dim_emotion"
+[0m11:10:52.169849 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:10:52.169849 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: BEGIN
+[0m11:10:52.169849 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:10:52.216338 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.216338 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:10:52.216338 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_emotion"} */
+
+  create view `emotionops_warehouse`.`stg_dim_emotion__dbt_tmp`
+    
+    
+  as (
+    select emotion_key, emotion_label, sentiment
+from emotionops_warehouse.dim_emotion
+  );
+[0m11:10:52.225725 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.225725 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:10:52.225725 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_emotion"} */
+
+    drop view if exists `emotionops_warehouse`.`stg_dim_emotion__dbt_backup` cascade
+  
+[0m11:10:52.225725 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.232201 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:10:52.232201 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_emotion"} */
+
+    rename table `emotionops_warehouse`.`stg_dim_emotion` to `emotionops_warehouse`.`stg_dim_emotion__dbt_backup`
+  
+[0m11:10:52.232201 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.232201 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:10:52.232201 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_emotion"} */
+
+    drop view if exists `emotionops_warehouse`.`stg_dim_emotion` cascade
+  
+[0m11:10:52.232201 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.232201 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:10:52.232201 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_emotion"} */
+
+    rename table `emotionops_warehouse`.`stg_dim_emotion__dbt_tmp` to `emotionops_warehouse`.`stg_dim_emotion`
+  
+[0m11:10:52.232201 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.232201 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: COMMIT
+[0m11:10:52.248338 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:10:52.248338 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: COMMIT
+[0m11:10:52.248338 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.248338 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_emotion"
+[0m11:10:52.248338 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_emotion"} */
+drop view if exists `emotionops_warehouse`.`stg_dim_emotion__dbt_backup`
+[0m11:10:52.248338 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.248338 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_emotion (execute): 11:10:52.169849 => 11:10:52.248338
+[0m11:10:52.248338 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_emotion: Close
+[0m11:10:52.248338 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'cc3f5046-4697-4b98-bafc-3c6f16b62fba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFABCDD3D0>]}
+[0m11:10:52.248338 [info ] [Thread-1 (]: 2 of 6 OK created sql view model emotionops_warehouse.stg_dim_emotion .......... [[32mSUCCESS 0[0m in 0.09s]
+[0m11:10:52.248338 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.stg_dim_emotion
+[0m11:10:52.248338 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.stg_dim_user
+[0m11:10:52.248338 [info ] [Thread-1 (]: 3 of 6 START sql view model emotionops_warehouse.stg_dim_user .................. [RUN]
+[0m11:10:52.248338 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.emotionops_dbt.stg_dim_emotion, now model.emotionops_dbt.stg_dim_user)
+[0m11:10:52.248338 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.stg_dim_user
+[0m11:10:52.264055 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.stg_dim_user"
+[0m11:10:52.264055 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_user (compile): 11:10:52.248338 => 11:10:52.264055
+[0m11:10:52.264055 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.stg_dim_user
+[0m11:10:52.264055 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.stg_dim_user"
+[0m11:10:52.264055 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:10:52.264055 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: BEGIN
+[0m11:10:52.264055 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:10:52.313553 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.313553 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:10:52.313553 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_user"} */
+
+  create view `emotionops_warehouse`.`stg_dim_user__dbt_tmp`
+    
+    
+  as (
+    select user_key, source_user_id, email, full_name
+from emotionops_warehouse.dim_user
+  );
+[0m11:10:52.313553 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.313553 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:10:52.313553 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_user"} */
+
+    drop view if exists `emotionops_warehouse`.`stg_dim_user__dbt_backup` cascade
+  
+[0m11:10:52.313553 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.326172 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:10:52.327193 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_user"} */
+
+    rename table `emotionops_warehouse`.`stg_dim_user` to `emotionops_warehouse`.`stg_dim_user__dbt_backup`
+  
+[0m11:10:52.329631 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.333636 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:10:52.334228 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_user"} */
+
+    drop view if exists `emotionops_warehouse`.`stg_dim_user` cascade
+  
+[0m11:10:52.334228 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.334228 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:10:52.334228 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_user"} */
+
+    rename table `emotionops_warehouse`.`stg_dim_user__dbt_tmp` to `emotionops_warehouse`.`stg_dim_user`
+  
+[0m11:10:52.334228 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.342872 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: COMMIT
+[0m11:10:52.342872 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:10:52.342872 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: COMMIT
+[0m11:10:52.342872 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.346883 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_dim_user"
+[0m11:10:52.346883 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_dim_user"} */
+drop view if exists `emotionops_warehouse`.`stg_dim_user__dbt_backup`
+[0m11:10:52.349523 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.349523 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_dim_user (execute): 11:10:52.264055 => 11:10:52.349523
+[0m11:10:52.349523 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_dim_user: Close
+[0m11:10:52.349523 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'cc3f5046-4697-4b98-bafc-3c6f16b62fba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFABD234D0>]}
+[0m11:10:52.349523 [info ] [Thread-1 (]: 3 of 6 OK created sql view model emotionops_warehouse.stg_dim_user ............. [[32mSUCCESS 0[0m in 0.10s]
+[0m11:10:52.349523 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.stg_dim_user
+[0m11:10:52.349523 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.stg_emotion_events
+[0m11:10:52.349523 [info ] [Thread-1 (]: 4 of 6 START sql view model emotionops_warehouse.stg_emotion_events ............ [RUN]
+[0m11:10:52.349523 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.emotionops_dbt.stg_dim_user, now model.emotionops_dbt.stg_emotion_events)
+[0m11:10:52.349523 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.stg_emotion_events
+[0m11:10:52.349523 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.stg_emotion_events"
+[0m11:10:52.349523 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_emotion_events (compile): 11:10:52.349523 => 11:10:52.349523
+[0m11:10:52.349523 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.stg_emotion_events
+[0m11:10:52.349523 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.stg_emotion_events"
+[0m11:10:52.349523 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:10:52.349523 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: BEGIN
+[0m11:10:52.349523 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:10:52.396906 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.396906 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:10:52.396906 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_emotion_events"} */
+
+  create view `emotionops_warehouse`.`stg_emotion_events__dbt_tmp`
+    
+    
+  as (
+    select
+    event_key,
+    source_event_id,
+    date_key,
+    user_key,
+    emotion_key,
+    message_id,
+    conversation_id,
+    intensity,
+    confidence,
+    model_version,
+    created_at
+from emotionops_warehouse.fact_emotion_events
+  );
+[0m11:10:52.412988 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.412988 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:10:52.412988 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_emotion_events"} */
+
+    drop view if exists `emotionops_warehouse`.`stg_emotion_events__dbt_backup` cascade
+  
+[0m11:10:52.412988 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.412988 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:10:52.412988 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_emotion_events"} */
+
+    rename table `emotionops_warehouse`.`stg_emotion_events` to `emotionops_warehouse`.`stg_emotion_events__dbt_backup`
+  
+[0m11:10:52.412988 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.425866 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:10:52.425866 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_emotion_events"} */
+
+    drop view if exists `emotionops_warehouse`.`stg_emotion_events` cascade
+  
+[0m11:10:52.425866 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.428909 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:10:52.428909 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_emotion_events"} */
+
+    rename table `emotionops_warehouse`.`stg_emotion_events__dbt_tmp` to `emotionops_warehouse`.`stg_emotion_events`
+  
+[0m11:10:52.428909 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.428909 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: COMMIT
+[0m11:10:52.428909 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:10:52.428909 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: COMMIT
+[0m11:10:52.428909 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.428909 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.stg_emotion_events"
+[0m11:10:52.428909 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.stg_emotion_events"} */
+drop view if exists `emotionops_warehouse`.`stg_emotion_events__dbt_backup`
+[0m11:10:52.428909 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.428909 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.stg_emotion_events (execute): 11:10:52.349523 => 11:10:52.428909
+[0m11:10:52.428909 [debug] [Thread-1 (]: On model.emotionops_dbt.stg_emotion_events: Close
+[0m11:10:52.444667 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'cc3f5046-4697-4b98-bafc-3c6f16b62fba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFABD22FC0>]}
+[0m11:10:52.444667 [info ] [Thread-1 (]: 4 of 6 OK created sql view model emotionops_warehouse.stg_emotion_events ....... [[32mSUCCESS 0[0m in 0.10s]
+[0m11:10:52.444667 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.stg_emotion_events
+[0m11:10:52.444667 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.mart_daily_emotion_trends
+[0m11:10:52.444667 [info ] [Thread-1 (]: 5 of 6 START sql table model emotionops_warehouse.mart_daily_emotion_trends .... [RUN]
+[0m11:10:52.444667 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.emotionops_dbt.stg_emotion_events, now model.emotionops_dbt.mart_daily_emotion_trends)
+[0m11:10:52.444667 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.mart_daily_emotion_trends
+[0m11:10:52.444667 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:10:52.444667 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.mart_daily_emotion_trends (compile): 11:10:52.444667 => 11:10:52.444667
+[0m11:10:52.444667 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.mart_daily_emotion_trends
+[0m11:10:52.466462 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:10:52.473058 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:10:52.473058 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: BEGIN
+[0m11:10:52.474362 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:10:52.509872 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.509872 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:10:52.509872 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_daily_emotion_trends"} */
+
+  
+    
+
+  create  table
+    `emotionops_warehouse`.`mart_daily_emotion_trends__dbt_tmp`
+    
+    
+      as
+    
+    (
+      select
+    d.full_date,
+    d.day_name,
+    d.is_weekend,
+    e.emotion_label,
+    e.sentiment,
+    count(*) as event_count,
+    round(avg(f.confidence), 4) as avg_confidence,
+    round(avg(f.intensity), 4) as avg_intensity
+from `emotionops_warehouse`.`stg_emotion_events` f
+join `emotionops_warehouse`.`stg_dim_date` d on f.date_key = d.date_key
+join `emotionops_warehouse`.`stg_dim_emotion` e on f.emotion_key = e.emotion_key
+group by d.full_date, d.day_name, d.is_weekend, e.emotion_label, e.sentiment
+    )
+
+  
+[0m11:10:52.529938 [debug] [Thread-1 (]: SQL status: SUCCESS 6 in 0.0 seconds
+[0m11:10:52.533944 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:10:52.533944 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_daily_emotion_trends"} */
+
+    drop table if exists `emotionops_warehouse`.`mart_daily_emotion_trends__dbt_backup` cascade
+  
+[0m11:10:52.535946 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.535946 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:10:52.537949 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_daily_emotion_trends"} */
+
+    rename table `emotionops_warehouse`.`mart_daily_emotion_trends` to `emotionops_warehouse`.`mart_daily_emotion_trends__dbt_backup`
+  
+[0m11:10:52.545701 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.547743 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:10:52.547743 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_daily_emotion_trends"} */
+
+    drop table if exists `emotionops_warehouse`.`mart_daily_emotion_trends` cascade
+  
+[0m11:10:52.549745 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.551749 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:10:52.551749 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_daily_emotion_trends"} */
+
+    rename table `emotionops_warehouse`.`mart_daily_emotion_trends__dbt_tmp` to `emotionops_warehouse`.`mart_daily_emotion_trends`
+  
+[0m11:10:52.557528 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.557528 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: COMMIT
+[0m11:10:52.557528 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:10:52.557528 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: COMMIT
+[0m11:10:52.557528 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.557528 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_daily_emotion_trends"
+[0m11:10:52.557528 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_daily_emotion_trends"} */
+drop table if exists `emotionops_warehouse`.`mart_daily_emotion_trends__dbt_backup`
+[0m11:10:52.577144 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.578553 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.mart_daily_emotion_trends (execute): 11:10:52.444667 => 11:10:52.578553
+[0m11:10:52.578553 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_daily_emotion_trends: Close
+[0m11:10:52.578553 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'cc3f5046-4697-4b98-bafc-3c6f16b62fba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFABD22C30>]}
+[0m11:10:52.578553 [info ] [Thread-1 (]: 5 of 6 OK created sql table model emotionops_warehouse.mart_daily_emotion_trends  [[32mSUCCESS 6[0m in 0.13s]
+[0m11:10:52.578553 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.mart_daily_emotion_trends
+[0m11:10:52.584097 [debug] [Thread-1 (]: Began running node model.emotionops_dbt.mart_user_emotion_summary
+[0m11:10:52.584097 [info ] [Thread-1 (]: 6 of 6 START sql table model emotionops_warehouse.mart_user_emotion_summary .... [RUN]
+[0m11:10:52.584097 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.emotionops_dbt.mart_daily_emotion_trends, now model.emotionops_dbt.mart_user_emotion_summary)
+[0m11:10:52.584097 [debug] [Thread-1 (]: Began compiling node model.emotionops_dbt.mart_user_emotion_summary
+[0m11:10:52.584097 [debug] [Thread-1 (]: Writing injected SQL for node "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:10:52.584097 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.mart_user_emotion_summary (compile): 11:10:52.584097 => 11:10:52.584097
+[0m11:10:52.591048 [debug] [Thread-1 (]: Began executing node model.emotionops_dbt.mart_user_emotion_summary
+[0m11:10:52.596224 [debug] [Thread-1 (]: Writing runtime sql for node "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:10:52.597950 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:10:52.598960 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: BEGIN
+[0m11:10:52.598960 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m11:10:52.635217 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.635217 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:10:52.635217 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_user_emotion_summary"} */
+
+  
+    
+
+  create  table
+    `emotionops_warehouse`.`mart_user_emotion_summary__dbt_tmp`
+    
+    
+      as
+    
+    (
+      select
+    u.email,
+    u.full_name,
+    count(*) as total_events,
+    round(avg(f.confidence), 4) as avg_confidence,
+    sum(case when e.sentiment = 'positive' then 1 else 0 end) as positive_count,
+    sum(case when e.sentiment = 'negative' then 1 else 0 end) as negative_count,
+    sum(case when e.sentiment = 'neutral' then 1 else 0 end) as neutral_count,
+    round(100.0 * sum(case when e.sentiment = 'positive' then 1 else 0 end) / count(*), 1) as positive_pct,
+    round(100.0 * sum(case when e.sentiment = 'negative' then 1 else 0 end) / count(*), 1) as negative_pct
+from `emotionops_warehouse`.`stg_emotion_events` f
+join `emotionops_warehouse`.`stg_dim_user` u on f.user_key = u.user_key
+join `emotionops_warehouse`.`stg_dim_emotion` e on f.emotion_key = e.emotion_key
+group by u.email, u.full_name
+    )
+
+  
+[0m11:10:52.655730 [debug] [Thread-1 (]: SQL status: SUCCESS 2 in 0.0 seconds
+[0m11:10:52.657735 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:10:52.657735 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_user_emotion_summary"} */
+
+    drop table if exists `emotionops_warehouse`.`mart_user_emotion_summary__dbt_backup` cascade
+  
+[0m11:10:52.659758 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.661765 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:10:52.661765 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_user_emotion_summary"} */
+
+    rename table `emotionops_warehouse`.`mart_user_emotion_summary` to `emotionops_warehouse`.`mart_user_emotion_summary__dbt_backup`
+  
+[0m11:10:52.666780 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.666780 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:10:52.666780 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_user_emotion_summary"} */
+
+    drop table if exists `emotionops_warehouse`.`mart_user_emotion_summary` cascade
+  
+[0m11:10:52.666780 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.666780 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:10:52.666780 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_user_emotion_summary"} */
+
+    rename table `emotionops_warehouse`.`mart_user_emotion_summary__dbt_tmp` to `emotionops_warehouse`.`mart_user_emotion_summary`
+  
+[0m11:10:52.682848 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.682848 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: COMMIT
+[0m11:10:52.682848 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:10:52.682848 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: COMMIT
+[0m11:10:52.682848 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.682848 [debug] [Thread-1 (]: Using mysql connection "model.emotionops_dbt.mart_user_emotion_summary"
+[0m11:10:52.682848 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: /* {"app": "dbt", "dbt_version": "1.7.9", "profile_name": "emotionops_dbt", "target_name": "dev", "node_id": "model.emotionops_dbt.mart_user_emotion_summary"} */
+drop table if exists `emotionops_warehouse`.`mart_user_emotion_summary__dbt_backup`
+[0m11:10:52.682848 [debug] [Thread-1 (]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.698867 [debug] [Thread-1 (]: Timing info for model.emotionops_dbt.mart_user_emotion_summary (execute): 11:10:52.591048 => 11:10:52.682848
+[0m11:10:52.698867 [debug] [Thread-1 (]: On model.emotionops_dbt.mart_user_emotion_summary: Close
+[0m11:10:52.698867 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'cc3f5046-4697-4b98-bafc-3c6f16b62fba', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFABC9A810>]}
+[0m11:10:52.698867 [info ] [Thread-1 (]: 6 of 6 OK created sql table model emotionops_warehouse.mart_user_emotion_summary  [[32mSUCCESS 2[0m in 0.11s]
+[0m11:10:52.698867 [debug] [Thread-1 (]: Finished running node model.emotionops_dbt.mart_user_emotion_summary
+[0m11:10:52.698867 [debug] [MainThread]: Using mysql connection "master"
+[0m11:10:52.698867 [debug] [MainThread]: On master: BEGIN
+[0m11:10:52.698867 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m11:10:52.748009 [debug] [MainThread]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.749010 [debug] [MainThread]: On master: COMMIT
+[0m11:10:52.749010 [debug] [MainThread]: Using mysql connection "master"
+[0m11:10:52.750010 [debug] [MainThread]: On master: COMMIT
+[0m11:10:52.750010 [debug] [MainThread]: SQL status: SUCCESS 0 in 0.0 seconds
+[0m11:10:52.751058 [debug] [MainThread]: On master: Close
+[0m11:10:52.751058 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m11:10:52.751058 [debug] [MainThread]: Connection 'list_schemas' was properly closed.
+[0m11:10:52.751058 [debug] [MainThread]: Connection 'list_None_emotionops_warehouse' was properly closed.
+[0m11:10:52.751058 [debug] [MainThread]: Connection 'model.emotionops_dbt.mart_user_emotion_summary' was properly closed.
+[0m11:10:52.751058 [info ] [MainThread]: 
+[0m11:10:52.751058 [info ] [MainThread]: Finished running 4 view models, 2 table models in 0 hours 0 minutes and 0.93 seconds (0.93s).
+[0m11:10:52.751058 [debug] [MainThread]: Command end result
+[0m11:10:52.751058 [info ] [MainThread]: 
+[0m11:10:52.751058 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m11:10:52.764497 [info ] [MainThread]: 
+[0m11:10:52.764497 [info ] [MainThread]: Done. PASS=6 WARN=0 ERROR=0 SKIP=0 TOTAL=6
+[0m11:10:52.765571 [debug] [MainThread]: Command `dbt run` succeeded at 11:10:52.765571 after 2.25 seconds
+[0m11:10:52.765571 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFAA260E30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFAA225AF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DFAA225A90>]}
+[0m11:10:52.765571 [debug] [MainThread]: Flushing usage events
